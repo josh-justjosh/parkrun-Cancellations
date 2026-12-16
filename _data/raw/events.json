@@ -38574,26 +38574,6 @@
         }
       },
       {
-        "id": 2754,
-        "type": "Feature",
-        "geometry": {
-          "type": "Point",
-          "coordinates": [
-            -7.873244,
-            51.950567
-          ]
-        },
-        "properties": {
-          "eventname": "pobalscoilnatrionoide",
-          "EventLongName": "Pobalscoil na Tr\u00edon\u00f3ide parkrun",
-          "EventShortName": "Pobalscoil na Tr\u00edon\u00f3ide",
-          "LocalisedEventLongName": null,
-          "countrycode": 42,
-          "seriesid": 1,
-          "EventLocation": "Pobalscoil na Tr\u00edon\u00f3ide"
-        }
-      },
-      {
         "id": 2756,
         "type": "Feature",
         "geometry": {
@@ -60724,9 +60704,9 @@
           ]
         },
         "properties": {
-          "eventname": "montrose-juniors",
-          "EventLongName": "Montrose junior parkrun",
-          "EventShortName": "Montrose juniors",
+          "eventname": "montrosepark-juniors",
+          "EventLongName": "Montrose Park junior parkrun",
+          "EventShortName": "Montrose Park juniors",
           "LocalisedEventLongName": null,
           "countrycode": 97,
           "seriesid": 2,
@@ -60931,6 +60911,46 @@
           "countrycode": 97,
           "seriesid": 2,
           "EventLocation": "Victoria Park juniors, Malvern"
+        }
+      },
+      {
+        "id": 4064,
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -0.026478,
+            53.541278
+          ]
+        },
+        "properties": {
+          "eventname": "cleethorpescountrypark-juniors",
+          "EventLongName": "Cleethorpes Country Park junior parkrun",
+          "EventShortName": "Cleethorpes Country Park juniors",
+          "LocalisedEventLongName": null,
+          "countrycode": 97,
+          "seriesid": 2,
+          "EventLocation": "Cleethorpes Country Park juniors"
+        }
+      },
+      {
+        "id": 4065,
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            170.960419,
+            -42.719698
+          ]
+        },
+        "properties": {
+          "eventname": "hokitikariver",
+          "EventLongName": "Hokitika River parkrun",
+          "EventShortName": "Hokitika River",
+          "LocalisedEventLongName": null,
+          "countrycode": 65,
+          "seriesid": 1,
+          "EventLocation": "Hokitika River"
         }
       }
     ]
