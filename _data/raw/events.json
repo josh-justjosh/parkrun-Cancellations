@@ -60934,6 +60934,26 @@
         }
       },
       {
+        "id": 4062,
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            11.341816,
+            50.966885
+          ]
+        },
+        "properties": {
+          "eventname": "ilmpark",
+          "EventLongName": "Ilmpark parkrun",
+          "EventShortName": "Ilmpark",
+          "LocalisedEventLongName": null,
+          "countrycode": 32,
+          "seriesid": 1,
+          "EventLocation": "Ilmpark"
+        }
+      },
+      {
         "id": 4064,
         "type": "Feature",
         "geometry": {
@@ -61031,6 +61051,26 @@
           "countrycode": 65,
           "seriesid": 1,
           "EventLocation": "Island Reserve"
+        }
+      },
+      {
+        "id": 4078,
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            135.715647,
+            34.994104
+          ]
+        },
+        "properties": {
+          "eventname": "nishikyogokusogoundokoen",
+          "EventLongName": "Nishikyogoku Sogo Undo Koen parkrun",
+          "EventShortName": "Nishikyogoku Sogo Undo Koen",
+          "LocalisedEventLongName": "\u897f\u4eac\u6975\u7dcf\u5408\u904b\u52d5\u516c\u5712parkrun",
+          "countrycode": 46,
+          "seriesid": 1,
+          "EventLocation": "Nishikyogoku Sogo Undo Koen"
         }
       }
     ]
